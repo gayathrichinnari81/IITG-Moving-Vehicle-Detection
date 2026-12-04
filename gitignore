@@ -1,0 +1,10 @@
+VisDrone2019-DET-train/
+VisDrone2019-DET-val/
+VisDrone2019-DET-test-dev/
+VisDrone2019-DET-test-challenge/
+outputs/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+last.pt
